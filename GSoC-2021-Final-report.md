@@ -1,5 +1,5 @@
 
-This project is mainly an effort to improve the current sampling on the Orcal tool as is stated on this [issue](https://github.com/orcasound/orcagsoc/issues/26). Three points of the issue were addressed 
+This [Gsoc project](https://summerofcode.withgoogle.com/projects/#5544745767534592) is mainly an effort to improve the current sampling on the Orcal tool as is stated on this [issue](https://github.com/orcasound/orcagsoc/issues/26). Three points of the issue were addressed 
 
 * Add new sampling strategies to Orcaal, and analyze performance.
 * Add Tensorboard visualizations to Orcaal for ML experts
