@@ -27,6 +27,18 @@ After the embedding experimentation phase, the second phase was about integratin
 * Added functions to test the app locally [bb1467](https://github.com/orcasound/orcaal/commit/bb14671ad8d34fce017f3d89b056bfbbb458427d)
 * Added information metric to data returned in predict [410fad](https://github.com/orcasound/orcaal/commit/410fad82778d39a9ae4737c36879caa0b262d5e5)
 * Generate files to publish embedding projector from preprocessed folders [e07d1c](https://github.com/orcasound/orcaal/commit/e07d1cc19501030c8f21e2d4b4dab41733f5db42)
+* Analyze sampling strategies with embedding visualizations and clip listening[a106cfc](https://github.com/orcasound/orcaal/commit/a106cfc59e735c75828ef387cf3bfecdf9b2cf56)
+
+## To do 
+
+* Add the new information metric into the postgres database.
+* Add endpoint to use the alternative metric.
+
+## Blog posts
+
+* [Beginning the summer with the sea sounds](https://www.orcasound.net/2021/07/15/beginning-the-summer-with-the-sea-sounds/)
+* [Similarity and representation, another month of embedding experimentation](https://www.orcasound.net/2021/08/07/similarity-and-representation-another-month-of-embedding-experimentation/)
+
 
 
 
